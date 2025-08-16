@@ -1,1 +1,1 @@
-This is an expense tracking logic program.
+This is an expense tracking logic program. It takes input from an user about their expenses and helps to add, total, categorize and store them. It is fully developed by using python.
